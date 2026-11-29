@@ -166,7 +166,7 @@
 <div style="font-size: 1.25rem; font-weight: bold">📊 Stats</div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Projects-96-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Projects-97-blue?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Languages-42-green?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Live%20Sites-40-orange?style=for-the-badge" />
 </p>
