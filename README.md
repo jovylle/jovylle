@@ -30,12 +30,12 @@
   <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html&logoColor=white" />
   <img src="https://img.shields.io/badge/Shell-89E051?style=for-the-badge&logo=shell&logoColor=white" />
   <img src="https://img.shields.io/badge/D1-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Vite-000000?style=for-the-badge" />
   <img src="https://img.shields.io/badge/GitHub%20Actions-000000?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Nuxt%203-000000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Vite-000000?style=for-the-badge" />
   <img src="https://img.shields.io/badge/AI-000000?style=for-the-badge" />
   <img src="https://img.shields.io/badge/FastAPI-000000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/KV-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/claude-code-000000?style=for-the-badge" />
 </p>
 <!-- END: TECH_STACK -->
 
@@ -166,9 +166,9 @@
 <div style="font-size: 1.25rem; font-weight: bold">📊 Stats</div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Projects-101-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Languages-44-green?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Live%20Sites-41-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Projects-103-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Languages-45-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Live%20Sites-42-orange?style=for-the-badge" />
 </p>
 <!-- END: PROFILE_STATS -->
 
@@ -221,11 +221,27 @@
 <table>
 
 <tr>
+  <td align="center" valign="middle" width="150" style="padding: 10px;"><a href="https://mcp-test.uft1.com"><img src="https://content.jovylle.com/images/mcp-test-bench.png" alt="MCP Test Bench" width="140" style="border-radius: 8px;" /></a></td>
+  <td valign="middle" style="padding: 10px;">
+    <a href="https://mcp-test.uft1.com" style="color: #2F81F7; text-decoration: none; font-weight: 600;">MCP Test Bench</a>
+    <span style="font-size: 0.82em; color: #666; margin-left: 6px;">— TypeScript, Vite, MCP, Cloudflare Workers</span>
+    <br><span style="font-size: 0.85em; color: #444;">Test any MCP server in your browser. Health check, tool definition checks for AI agents, and a safe auto-test of read-on</span>
+  </td>
+</tr>
+<tr>
   <td align="center" valign="middle" width="150" style="padding: 10px;"><a href="https://github.com/jovylle/menubar-windows"><img src="https://content.jovylle.com/images/menubar-windows.png" alt="MenubarWindows" width="140" style="border-radius: 8px;" /></a></td>
   <td valign="middle" style="padding: 10px;">
     <a href="https://github.com/jovylle/menubar-windows" style="color: #2F81F7; text-decoration: none; font-weight: 600;">MenubarWindows</a>
     <span style="font-size: 0.82em; color: #666; margin-left: 6px;">— Swift, AppKit, SwiftUI, Accessibility</span>
     <br><span style="font-size: 0.85em; color: #444;">Window tabs in the menu bar's rarely used space. Notch-aware, or top left. Free macOS app.</span>
+  </td>
+</tr>
+<tr>
+  <td align="center" valign="middle" width="150" style="padding: 10px;"><a href="https://github.com/jovylle/macwindowhopper"><img src="https://content.jovylle.com/images/macwindowhopper.png" alt="macwindowhopper" width="140" style="border-radius: 8px;" /></a></td>
+  <td valign="middle" style="padding: 10px;">
+    <a href="https://github.com/jovylle/macwindowhopper" style="color: #2F81F7; text-decoration: none; font-weight: 600;">macwindowhopper</a>
+    <span style="font-size: 0.82em; color: #666; margin-left: 6px;">— Swift, accessibility, macos, menu-bar-app, window-switcher</span>
+    <br><span style="font-size: 0.85em; color: #444;">A macOS window switcher that tells you why it does not work. Option+Tab, hint letters, looks, diagnostics.</span>
   </td>
 </tr>
 <tr>
@@ -266,22 +282,6 @@
     <a href="https://freephoto.uft1.com" style="color: #2F81F7; text-decoration: none; font-weight: 600;">Free Photo Edit</a>
     <span style="font-size: 0.82em; color: #666; margin-left: 6px;">— Python, FastAPI, SQLite, Cloudflare Tunnel, OpenAI, Turnstile, Xendit, JavaScript, GitHub Actions</span>
     <br><span style="font-size: 0.85em; color: #444;">Free AI photo editor for Filipino users: upload up to five photos with a Tagalog, English or Bisaya instruction and get </span>
-  </td>
-</tr>
-<tr>
-  <td align="center" valign="middle" width="150" style="padding: 10px;"><a href="https://t3cc.jovylle.com"><img src="https://t3cc.jovylle.com/og-image.png" alt="T3 Command Code Harness" width="140" style="border-radius: 8px;" /></a></td>
-  <td valign="middle" style="padding: 10px;">
-    <a href="https://t3cc.jovylle.com" style="color: #2F81F7; text-decoration: none; font-weight: 600;">T3 Command Code Harness</a>
-    <span style="font-size: 0.82em; color: #666; margin-left: 6px;">— Shell, Node.js, ACP, T3 Code, Command Code, Cloudflare Workers, GitHub Actions</span>
-    <br><span style="font-size: 0.85em; color: #444;">Run the Command Code CLI as a first-class provider inside T3 Code over ACP: no proxy, no API key, just the login you alr</span>
-  </td>
-</tr>
-<tr>
-  <td align="center" valign="middle" width="150" style="padding: 10px;"><div style="width: 140px; height: 80px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 28px; font-weight: bold; color: rgba(255,255,255,0.9); background: linear-gradient(135deg, hsl(141, 55%, 45%), hsl(181, 60%, 55%));">S</div></td>
-  <td valign="middle" style="padding: 10px;">
-    <a href="https://content.jovylle.com/" style="color: #2F81F7; text-decoration: none; font-weight: 600;">Static Encrypted Git CMS</a>
-    <span style="font-size: 0.82em; color: #666; margin-left: 6px;">— TypeScript, Cloudflare Workers, Cloudflare D1, JSON Schema, AES-256-GCM, GitHub Actions, Vite</span>
-    <br><span style="font-size: 0.85em; color: #444;">Encrypted file-based content vault: git stores AES-256-GCM ciphertext, a Cloudflare Worker live-decrypts it from the Git</span>
   </td>
 </tr>
 </table>
