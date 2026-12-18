@@ -1,5 +1,5 @@
 <p align="center"><strong style="font-size: 1.5rem;">Hey, I'm Jovylle</strong></p>
-<p align="center">Fullstack Web Developer · JS / PHP / Vue / React / Laravel · Since 2017</p>
+<p align="center">Full-stack web developer in Cebu, Philippines · AI enablement: RAG chatbots, MCP servers, AI agents · PHP / Laravel / Python / TypeScript / Vue / React · Since 2017</p>
 
 <p align="center">
   <a href="https://jovylle.com" target="_blank">
@@ -11,8 +11,10 @@
 
 <div style="font-size: 1.25rem; font-weight: bold">About Me</div>
 
-- I like breaking things apart  
-- I poke around until something useful comes out
+- Full-stack web developer in Cebu, Philippines, coding since 2017
+- I build AI tools for myself and for other people: RAG chatbots, MCP servers, AI agents, and AI tools for support
+- I use AI to speed up development and code review
+- Stack: PHP, Laravel, Python, Ruby, Go, Rust, JavaScript, TypeScript, Vue, React
 
 ---
 
